@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academic CV | Mathematician & Machine Learning Researcher</title>
+    <title>Vaios Laschos | Mathematician &amp; Machine Learning Researcher</title>
+    <meta name="description" content="CV of Vaios Laschos, mathematician and machine learning researcher at Kausable: prior-data fitted networks, time-series forecasting, optimal transport and gradient flows.">
     <style>
         :root {
             --primary-color: #2c3e50;
@@ -251,7 +252,7 @@
         
         .skills-container {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-template-columns: repeat(2, 1fr);
             gap: 2rem;
         }
         
@@ -352,6 +353,18 @@
         
         .stat-label {
             color: var(--light-text);
+        }
+        
+        .about-content a, .papers a {
+            color: #1f6fa8;
+        }
+        
+        .papers {
+            margin: 0.8rem 0 0 1.5rem;
+        }
+        
+        .papers li {
+            margin-bottom: 0.6rem;
         }
         
         .teaching-container {
@@ -456,6 +469,15 @@
             .skills-container, .research-grid {
                 grid-template-columns: 1fr;
             }
+            
+            .nav-container {
+                justify-content: flex-start;
+                overflow-x: auto;
+            }
+            
+            .nav-links li a {
+                padding: 1rem 0.7rem;
+            }
         }
     </style>
 </head>
@@ -499,22 +521,31 @@
         <div class="container">
             <h2 class="section-title">About Me</h2>
             <div class="about-content">
-                <p>Mathematician with extensive postdoctoral experience, specializing in the intersection of mathematics and machine learning. Background in Pure Mathematics with a PhD in Applied Mathematics, focusing on Large Deviation Theory and Gradient Flows on spaces of probability measures (a.k.a Wasserstein space). Evolved from studying abstract mathematical questions to applied fields with connections to natural sciences and machine learning.</p>
-                <p>During my career I changed various research topics in an never ending quest of finding a topic that exhibits the golden ratio between challenge and impact. Currently I am working in a group where Bayesian tools are used for machine learning and general optimization. In the last two years, I have been polishing my ML skills with an emphasis on everything related to Large Language Models (LLMs), including developing various projects (portfolio available at Metaskepsis.com) and training LLMs for reasoning (portfolio available at huggingface.co/Metaskepsis). Currently running a seminar for my entire organization (WIAS) where I educate colleagues on the uses of LLMs with the scope of facilitating new research on the topic.</p>
+                <p>I am a mathematician working on machine learning. Since January 2026 I have been a machine learning researcher at <a href="https://kausable.ai">Kausable</a>, an AI company in Heidelberg. I work on prior-data fitted networks (PFNs) and foundation models for time series: models that learn from synthetic data and then make predictions on new real data without retraining.</p>
+                <p>From 2013 to 2025 I was a postdoctoral researcher in Leipzig, Providence and Berlin. My background is in Pure Mathematics, with a PhD in Applied Mathematics on Large Deviation Theory and Gradient Flows on spaces of probability measures (a.k.a. Wasserstein space). I changed research topics several times, in a never-ending quest for one that has the golden ratio between challenge and impact. In my last years at WIAS I worked with Bayesian tools for machine learning and optimization and ran a seminar on Large Language Models (LLMs) for the whole institute. Alongside that I trained LLMs for reasoning (models at <a href="https://huggingface.co/Metaskepsis">huggingface.co/Metaskepsis</a>).</p>
+                <p>I still do mathematics. My current topics are gradient flows, optimal transport and large deviations, and I use AI agents and the Lean proof assistant to find and check proofs. In my free time I build browser games, German learning tools and educational films, which are at <a href="https://metaskepsis.com">Metaskepsis.com</a>.</p>
             </div>
         </div>
     </section>
     
     <section id="experience">
         <div class="container">
-            <h2 class="section-title">Academic Appointments</h2>
+            <h2 class="section-title">Experience</h2>
             <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="date">2026 - Present</span>
+                        <h3 class="institution">Kausable, Heidelberg</h3>
+                        <p class="position">Machine Learning Researcher</p>
+                        <p class="description">Prior-data fitted networks (PFNs), foundation models for time-series forecasting, learning from synthetic data.</p>
+                    </div>
+                </div>
                 <div class="timeline-item right">
                     <div class="timeline-content">
-                        <span class="date">2021 - Present</span>
-                        <h3 class="institution">WIAS</h3>
+                        <span class="date">2021 - 2025</span>
+                        <h3 class="institution">WIAS, Berlin</h3>
                         <p class="position">Postdoctoral Researcher</p>
-                        <p class="description">Bayesian methods on optimal transport, optimal transport and rough paths, algorithms on discrete optimal transport, EVIs on spaces of measures.</p>
+                        <p class="description">Bayesian methods on optimal transport, optimal transport and rough paths, algorithms on discrete optimal transport, EVIs on spaces of measures. Ran an institute-wide seminar on LLMs.</p>
                     </div>
                 </div>
                 <div class="timeline-item left">
@@ -528,7 +559,7 @@
                 <div class="timeline-item right">
                     <div class="timeline-content">
                         <span class="date">2015 - 2017</span>
-                        <h3 class="institution">WIAS</h3>
+                        <h3 class="institution">WIAS, Berlin</h3>
                         <p class="position">Postdoctoral Researcher</p>
                         <p class="description">Metrics on spaces of probability measures.</p>
                     </div>
@@ -593,7 +624,7 @@
                 <h3>Publication Summary</h3>
                 <div class="stats">
                     <div class="stat-item">
-                        <div class="stat-number">12</div>
+                        <div class="stat-number">13</div>
                         <div class="stat-label">Journal Publications</div>
                     </div>
                     <div class="stat-item">
@@ -601,14 +632,15 @@
                         <div class="stat-label">Conference Publication</div>
                     </div>
                     <div class="stat-item">
-                        <div class="stat-number">2</div>
-                        <div class="stat-label">Submitted Papers</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">2010-2024</div>
+                        <div class="stat-number">2010-2026</div>
                         <div class="stat-label">Publication Years</div>
                     </div>
                 </div>
+                <h3>Recent Papers</h3>
+                <ul class="papers">
+                    <li>V. Laschos, <a href="https://arxiv.org/abs/2611.40057">Convex energies and EVI flows in Hellinger-Kantorovich geometry</a>. Preprint, arXiv:2611.40057 (2026).</li>
+                    <li>V. Laschos and A. Mielke, <a href="https://arxiv.org/abs/2207.09815">Evolutionary variational inequalities on the Hellinger-Kantorovich and spherical Hellinger-Kantorovich spaces</a>. Comm. Partial Differential Equations 51 (2026) 193-235.</li>
+                </ul>
             </div>
             
             <div class="research-grid">
@@ -624,6 +656,8 @@
                             <li>PDEs</li>
                             <li>Fractal sets</li>
                             <li>Optimal Transportation</li>
+                            <li>Evolutionary Variational Inequalities (EVIs)</li>
+                            <li>Formal Proofs in Lean</li>
                         </ul>
                     </div>
                 </div>
@@ -634,7 +668,11 @@
                     </div>
                     <div class="research-card-body">
                         <ul>
-                            <li>Large Language Models (LLMs)</li>
+                            <li>Prior-Data Fitted Networks (PFNs)</li>
+                            <li>Time-Series Foundation Models</li>
+                            <li>Learning from Synthetic Data</li>
+                            <li>In-Context Learning</li>
+                            <li>Large Language Models (LLMs) and AI Agents</li>
                             <li>LLM Training for Reasoning</li>
                             <li>Optimal Transport for Machine Learning</li>
                             <li>Generative Networks with Optimal Transport</li>
@@ -732,7 +770,7 @@
         <div class="container">
             <h2 class="section-title">Skills</h2>
             
-            <div class="skills-container" style="grid-template-columns: repeat(2, 1fr);">
+            <div class="skills-container">
                 <div class="skill-category">
                     <h3>Technical Skills</h3>
                     
@@ -961,7 +999,7 @@
     <footer>
         <div class="container">
             <div class="footer-content">
-                <p>&copy; 2025 Vaios Laschos - Mathematician & Machine Learning Researcher</p>
+                <p>&copy; 2026 Vaios Laschos - Mathematician &amp; Machine Learning Researcher</p>
                 <div class="footer-links">
                     <a href="mailto:artnoage@gmail.com">Email</a>
                     <a href="https://www.linkedin.com/in/vaios-laschos-882b01b6">LinkedIn</a>
