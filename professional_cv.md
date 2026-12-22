@@ -105,7 +105,7 @@ Focus on Real Analysis
 ## PUBLICATIONS & RESEARCH IMPACT
 
 ### Research Output
-- **13 Journal Publications** (2010-2026)
+- **12 Journal Publications** (2010-2026)
 - **3 Conference Publications** (CCN 2019, ICML 2025, NeurIPS 2026)
 
 ### Key Research Contributions
@@ -126,6 +126,7 @@ Focus on Real Analysis
 
 **Recent Papers**
 - In-context learning to predict critical transitions in dynamical systems, NeurIPS 2026, arXiv:2605.12308
+- In-context learning of tipping points, Workshop on Tackling Climate Change with Machine Learning, NeurIPS 2026
 - Convex energies and EVI flows in Hellinger-Kantorovich geometry, arXiv:2611.40057 (2026)
 - With A. Mielke: Evolutionary variational inequalities on the Hellinger-Kantorovich and spherical Hellinger-Kantorovich spaces, Comm. Partial Differential Equations 51 (2026) 193-235
 - Universal Neural Optimal Transport, ICML 2025, PMLR 267:19196-19232
